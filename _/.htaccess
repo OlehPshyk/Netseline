@@ -1,0 +1,25 @@
+# Enable URL Rewriting
+RewriteEngine On
+
+# Redirect .html extensions to clean URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Clean URL rewrites
+RewriteRule ^privacy-policy$ pages/privacy_policy_page.html [L]
+RewriteRule ^terms-of-service$ pages/terms_of_service_page.html [L]
+RewriteRule ^cookies-policy$ pages/cookie_policy_page.html [L]
+RewriteRule ^cookie-policy$ pages/cookie_policy_page.html [L]
+RewriteRule ^partner-resources$ pages/partner_resources_page.html [L]
+RewriteRule ^media-kit$ pages/media_kit_page.html [L]
+
+# Redirect .html to clean URLs
+RewriteCond %{THE_REQUEST} /pages/([^_]+)_([^_]+)_page\.html [NC]
+RewriteRule ^ /%1-%2? [R=301,L]
+
+RewriteCond %{THE_REQUEST} /pages/([^_]+)_page\.html [NC]
+RewriteRule ^ /%1? [R=301,L]
+
+# Redirect index.html to root
+RewriteCond %{THE_REQUEST} /index\.html [NC]
+RewriteRule ^ /? [R=301,L]

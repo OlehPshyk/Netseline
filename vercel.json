@@ -1,0 +1,61 @@
+{
+  "rewrites": [
+    {
+      "source": "/privacy-policy",
+      "destination": "/pages/privacy_policy_page.html"
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/pages/terms_of_service_page.html"
+    },
+    {
+      "source": "/cookies-policy",
+      "destination": "/pages/cookie_policy_page.html"
+    },
+    {
+      "source": "/cookie-policy",
+      "destination": "/pages/cookie_policy_page.html"
+    },
+    {
+      "source": "/partner-resources",
+      "destination": "/pages/partner_resources_page.html"
+    },
+    {
+      "source": "/media-kit",
+      "destination": "/pages/media_kit_page.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/pages/privacy_policy_page.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/pages/terms_of_service_page.html",
+      "destination": "/terms-of-service",
+      "permanent": true
+    },
+    {
+      "source": "/pages/cookie_policy_page.html",
+      "destination": "/cookies-policy",
+      "permanent": true
+    },
+    {
+      "source": "/pages/partner_resources_page.html",
+      "destination": "/partner-resources",
+      "permanent": true
+    },
+    {
+      "source": "/pages/media_kit_page.html",
+      "destination": "/media-kit",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
+

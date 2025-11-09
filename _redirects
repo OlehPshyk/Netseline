@@ -1,0 +1,18 @@
+# Netlify redirects for clean URLs
+/privacy-policy /pages/privacy_policy_page.html 200
+/terms-of-service /pages/terms_of_service_page.html 200
+/cookies-policy /pages/cookie_policy_page.html 200
+/cookie-policy /pages/cookie_policy_page.html 200
+/partner-resources /pages/partner_resources_page.html 200
+/media-kit /pages/media_kit_page.html 200
+
+# Redirect .html to clean URLs
+/pages/privacy_policy_page.html /privacy-policy 301
+/pages/terms_of_service_page.html /terms-of-service 301
+/pages/cookie_policy_page.html /cookies-policy 301
+/pages/partner_resources_page.html /partner-resources 301
+/pages/media_kit_page.html /media-kit 301
+
+# Redirect index.html to root
+/index.html / 301
+
